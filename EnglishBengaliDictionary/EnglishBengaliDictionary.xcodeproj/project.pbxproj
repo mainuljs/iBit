@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EBD001 /* EnglishBengaliDictionaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD101 /* EnglishBengaliDictionaryApp.swift */; };
+		EBD002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD102 /* ContentView.swift */; };
+		EBD003 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD103 /* AppConfiguration.swift */; };
+		EBD004 /* BaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD104 /* BaseViewModel.swift */; };
+		EBD005 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD105 /* AppRouter.swift */; };
+		EBD006 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD106 /* AppTheme.swift */; };
+		EBD007 /* AppSearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD107 /* AppSearchBar.swift */; };
+		EBD008 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD108 /* LoadingView.swift */; };
+		EBD009 /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD109 /* ErrorView.swift */; };
+		EBD00A /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD10A /* EmptyStateView.swift */; };
+		EBD00B /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD10B /* CardView.swift */; };
+		EBD00C /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD10C /* View+Extensions.swift */; };
+		EBD00D /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD10D /* DataService.swift */; };
+		EBD00E /* DictionaryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD10E /* DictionaryEntry.swift */; };
+		EBD00F /* DictionaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD10F /* DictionaryService.swift */; };
+		EBD010 /* DictionaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD110 /* DictionaryViewModel.swift */; };
+		EBD011 /* DictionaryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD111 /* DictionaryListView.swift */; };
+		EBD012 /* DictionaryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD112 /* DictionaryRowView.swift */; };
+		EBD013 /* WordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD113 /* WordDetailView.swift */; };
+		EBD014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EBD114 /* Assets.xcassets */; };
+		EBD015 /* sample_dictionary.json in Resources */ = {isa = PBXBuildFile; fileRef = EBD115 /* sample_dictionary.json */; };
+		EBD016 /* AppDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD116 /* AppDestination.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		EBD100 /* EnglishBengaliDictionary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EnglishBengaliDictionary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EBD101 /* EnglishBengaliDictionaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnglishBengaliDictionaryApp.swift; sourceTree = "<group>"; };
+		EBD102 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EBD103 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		EBD104 /* BaseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewModel.swift; sourceTree = "<group>"; };
+		EBD105 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		EBD106 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		EBD107 /* AppSearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSearchBar.swift; sourceTree = "<group>"; };
+		EBD108 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		EBD109 /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
+		EBD10A /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		EBD10B /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		EBD10C /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+		EBD10D /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		EBD10E /* DictionaryEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryEntry.swift; sourceTree = "<group>"; };
+		EBD10F /* DictionaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryService.swift; sourceTree = "<group>"; };
+		EBD110 /* DictionaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryViewModel.swift; sourceTree = "<group>"; };
+		EBD111 /* DictionaryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryListView.swift; sourceTree = "<group>"; };
+		EBD112 /* DictionaryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryRowView.swift; sourceTree = "<group>"; };
+		EBD113 /* WordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordDetailView.swift; sourceTree = "<group>"; };
+		EBD114 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EBD115 /* sample_dictionary.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sample_dictionary.json; sourceTree = "<group>"; };
+		EBD116 /* AppDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDestination.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EBD200 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EBD300 = {
+			isa = PBXGroup;
+			children = (
+				EBD301 /* EnglishBengaliDictionary */,
+				EBD302 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EBD301 /* EnglishBengaliDictionary */ = {
+			isa = PBXGroup;
+			children = (
+				EBD303 /* App */,
+				EBD304 /* Core */,
+				EBD305 /* Features */,
+				EBD306 /* Resources */,
+			);
+			path = EnglishBengaliDictionary;
+			sourceTree = "<group>";
+		};
+		EBD302 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EBD100 /* EnglishBengaliDictionary.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EBD303 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				EBD101 /* EnglishBengaliDictionaryApp.swift */,
+				EBD102 /* ContentView.swift */,
+				EBD116 /* AppDestination.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EBD304 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EBD103 /* AppConfiguration.swift */,
+				EBD307 /* ViewModels */,
+				EBD308 /* Navigation */,
+				EBD309 /* Theme */,
+				EBD30A /* Components */,
+				EBD30B /* Extensions */,
+				EBD30C /* Services */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		EBD305 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				EBD30D /* Dictionary */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		EBD306 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EBD114 /* Assets.xcassets */,
+				EBD115 /* sample_dictionary.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EBD307 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EBD104 /* BaseViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		EBD308 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				EBD105 /* AppRouter.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		EBD309 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				EBD106 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		EBD30A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				EBD107 /* AppSearchBar.swift */,
+				EBD108 /* LoadingView.swift */,
+				EBD109 /* ErrorView.swift */,
+				EBD10A /* EmptyStateView.swift */,
+				EBD10B /* CardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		EBD30B /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				EBD10C /* View+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		EBD30C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				EBD10D /* DataService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EBD30D /* Dictionary */ = {
+			isa = PBXGroup;
+			children = (
+				EBD30E /* Models */,
+				EBD30F /* Services */,
+				EBD310 /* ViewModels */,
+				EBD311 /* Views */,
+			);
+			path = Dictionary;
+			sourceTree = "<group>";
+		};
+		EBD30E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				EBD10E /* DictionaryEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EBD30F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				EBD10F /* DictionaryService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EBD310 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EBD110 /* DictionaryViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		EBD311 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EBD111 /* DictionaryListView.swift */,
+				EBD112 /* DictionaryRowView.swift */,
+				EBD113 /* WordDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EBD400 /* EnglishBengaliDictionary */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EBD500 /* Build configuration list for PBXNativeTarget "EnglishBengaliDictionary" */;
+			buildPhases = (
+				EBD401 /* Sources */,
+				EBD200 /* Frameworks */,
+				EBD402 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EnglishBengaliDictionary;
+			productName = EnglishBengaliDictionary;
+			productReference = EBD100 /* EnglishBengaliDictionary.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EBD600 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					EBD400 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = EBD501 /* Build configuration list for PBXProject "EnglishBengaliDictionary" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EBD300;
+			productRefGroup = EBD302 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EBD400 /* EnglishBengaliDictionary */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EBD402 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBD014 /* Assets.xcassets in Resources */,
+				EBD015 /* sample_dictionary.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EBD401 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBD001 /* EnglishBengaliDictionaryApp.swift in Sources */,
+				EBD002 /* ContentView.swift in Sources */,
+				EBD016 /* AppDestination.swift in Sources */,
+				EBD003 /* AppConfiguration.swift in Sources */,
+				EBD004 /* BaseViewModel.swift in Sources */,
+				EBD005 /* AppRouter.swift in Sources */,
+				EBD006 /* AppTheme.swift in Sources */,
+				EBD007 /* AppSearchBar.swift in Sources */,
+				EBD008 /* LoadingView.swift in Sources */,
+				EBD009 /* ErrorView.swift in Sources */,
+				EBD00A /* EmptyStateView.swift in Sources */,
+				EBD00B /* CardView.swift in Sources */,
+				EBD00C /* View+Extensions.swift in Sources */,
+				EBD00D /* DataService.swift in Sources */,
+				EBD00E /* DictionaryEntry.swift in Sources */,
+				EBD00F /* DictionaryService.swift in Sources */,
+				EBD010 /* DictionaryViewModel.swift in Sources */,
+				EBD011 /* DictionaryListView.swift in Sources */,
+				EBD012 /* DictionaryRowView.swift in Sources */,
+				EBD013 /* WordDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EBD700 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EBD701 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EBD702 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "English-Bengali Dictionary";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ibit.EnglishBengaliDictionary;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EBD703 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "English-Bengali Dictionary";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ibit.EnglishBengaliDictionary;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EBD500 /* Build configuration list for PBXNativeTarget "EnglishBengaliDictionary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBD702 /* Debug */,
+				EBD703 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EBD501 /* Build configuration list for PBXProject "EnglishBengaliDictionary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBD700 /* Debug */,
+				EBD701 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EBD600 /* Project object */;
+}
