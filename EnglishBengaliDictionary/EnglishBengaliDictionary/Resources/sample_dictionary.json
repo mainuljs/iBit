@@ -1,0 +1,252 @@
+[
+  {
+    "id": "1",
+    "english": "Hello",
+    "bengali": "হ্যালো",
+    "phonetic": "həˈloʊ",
+    "part_of_speech": "interjection",
+    "example_english": "Hello, how are you?",
+    "example_bengali": "হ্যালো, আপনি কেমন আছেন?",
+    "synonyms": ["Hi", "Hey", "Greetings"]
+  },
+  {
+    "id": "2",
+    "english": "Water",
+    "bengali": "পানি",
+    "phonetic": "ˈwɔːtər",
+    "part_of_speech": "noun",
+    "example_english": "I need a glass of water.",
+    "example_bengali": "আমার এক গ্লাস পানি দরকার।",
+    "synonyms": ["Aqua", "H2O"]
+  },
+  {
+    "id": "3",
+    "english": "Book",
+    "bengali": "বই",
+    "phonetic": "bʊk",
+    "part_of_speech": "noun",
+    "example_english": "She is reading a book.",
+    "example_bengali": "সে একটি বই পড়ছে।",
+    "synonyms": ["Volume", "Text"]
+  },
+  {
+    "id": "4",
+    "english": "Love",
+    "bengali": "ভালোবাসা",
+    "phonetic": "lʌv",
+    "part_of_speech": "noun",
+    "example_english": "Love is a beautiful feeling.",
+    "example_bengali": "ভালোবাসা একটি সুন্দর অনুভূতি।",
+    "synonyms": ["Affection", "Devotion"]
+  },
+  {
+    "id": "5",
+    "english": "Food",
+    "bengali": "খাবার",
+    "phonetic": "fuːd",
+    "part_of_speech": "noun",
+    "example_english": "The food was delicious.",
+    "example_bengali": "খাবারটি সুস্বাদু ছিল।",
+    "synonyms": ["Meal", "Cuisine"]
+  },
+  {
+    "id": "6",
+    "english": "Mother",
+    "bengali": "মা",
+    "phonetic": "ˈmʌðər",
+    "part_of_speech": "noun",
+    "example_english": "My mother cooks wonderful meals.",
+    "example_bengali": "আমার মা দারুণ খাবার রান্না করেন।",
+    "synonyms": ["Mom", "Mama"]
+  },
+  {
+    "id": "7",
+    "english": "Father",
+    "bengali": "বাবা",
+    "phonetic": "ˈfɑːðər",
+    "part_of_speech": "noun",
+    "example_english": "My father works in an office.",
+    "example_bengali": "আমার বাবা একটি অফিসে কাজ করেন।",
+    "synonyms": ["Dad", "Papa"]
+  },
+  {
+    "id": "8",
+    "english": "Friend",
+    "bengali": "বন্ধু",
+    "phonetic": "frend",
+    "part_of_speech": "noun",
+    "example_english": "He is my best friend.",
+    "example_bengali": "সে আমার সবচেয়ে ভালো বন্ধু।",
+    "synonyms": ["Companion", "Pal"]
+  },
+  {
+    "id": "9",
+    "english": "School",
+    "bengali": "স্কুল",
+    "phonetic": "skuːl",
+    "part_of_speech": "noun",
+    "example_english": "Children go to school every day.",
+    "example_bengali": "শিশুরা প্রতিদিন স্কুলে যায়।",
+    "synonyms": ["Academy", "Institution"]
+  },
+  {
+    "id": "10",
+    "english": "Teacher",
+    "bengali": "শিক্ষক",
+    "phonetic": "ˈtiːtʃər",
+    "part_of_speech": "noun",
+    "example_english": "The teacher explained the lesson clearly.",
+    "example_bengali": "শিক্ষক স্পষ্টভাবে পাঠটি ব্যাখ্যা করলেন।",
+    "synonyms": ["Instructor", "Educator"]
+  },
+  {
+    "id": "11",
+    "english": "Student",
+    "bengali": "ছাত্র",
+    "phonetic": "ˈstuːdənt",
+    "part_of_speech": "noun",
+    "example_english": "The student studied hard for the exam.",
+    "example_bengali": "ছাত্রটি পরীক্ষার জন্য কঠোর পরিশ্রম করেছিল।",
+    "synonyms": ["Pupil", "Learner"]
+  },
+  {
+    "id": "12",
+    "english": "House",
+    "bengali": "বাড়ি",
+    "phonetic": "haʊs",
+    "part_of_speech": "noun",
+    "example_english": "They built a new house.",
+    "example_bengali": "তারা একটি নতুন বাড়ি তৈরি করেছে।",
+    "synonyms": ["Home", "Residence"]
+  },
+  {
+    "id": "13",
+    "english": "Sun",
+    "bengali": "সূর্য",
+    "phonetic": "sʌn",
+    "part_of_speech": "noun",
+    "example_english": "The sun rises in the east.",
+    "example_bengali": "সূর্য পূর্ব দিকে ওঠে।",
+    "synonyms": ["Solar", "Daystar"]
+  },
+  {
+    "id": "14",
+    "english": "Moon",
+    "bengali": "চাঁদ",
+    "phonetic": "muːn",
+    "part_of_speech": "noun",
+    "example_english": "The moon is bright tonight.",
+    "example_bengali": "আজ রাতে চাঁদ উজ্জ্বল।",
+    "synonyms": ["Lunar", "Satellite"]
+  },
+  {
+    "id": "15",
+    "english": "Rain",
+    "bengali": "বৃষ্টি",
+    "phonetic": "reɪn",
+    "part_of_speech": "noun",
+    "example_english": "It started to rain in the afternoon.",
+    "example_bengali": "বিকেলে বৃষ্টি শুরু হয়েছিল।",
+    "synonyms": ["Shower", "Downpour"]
+  },
+  {
+    "id": "16",
+    "english": "Happy",
+    "bengali": "খুশি",
+    "phonetic": "ˈhæpi",
+    "part_of_speech": "adjective",
+    "example_english": "She felt happy after hearing the news.",
+    "example_bengali": "খবর শুনে সে খুশি হয়েছিল।",
+    "synonyms": ["Joyful", "Glad"]
+  },
+  {
+    "id": "17",
+    "english": "Sad",
+    "bengali": "দুঃখিত",
+    "phonetic": "sæd",
+    "part_of_speech": "adjective",
+    "example_english": "He was sad to leave his hometown.",
+    "example_bengali": "নিজের শহর ছেড়ে যেতে সে দুঃখিত ছিল।",
+    "synonyms": ["Unhappy", "Sorrowful"]
+  },
+  {
+    "id": "18",
+    "english": "Beautiful",
+    "bengali": "সুন্দর",
+    "phonetic": "ˈbjuːtɪfəl",
+    "part_of_speech": "adjective",
+    "example_english": "The garden is very beautiful.",
+    "example_bengali": "বাগানটি খুব সুন্দর।",
+    "synonyms": ["Lovely", "Gorgeous"]
+  },
+  {
+    "id": "19",
+    "english": "Eat",
+    "bengali": "খাওয়া",
+    "phonetic": "iːt",
+    "part_of_speech": "verb",
+    "example_english": "We eat rice every day.",
+    "example_bengali": "আমরা প্রতিদিন ভাত খাই।",
+    "synonyms": ["Consume", "Dine"]
+  },
+  {
+    "id": "20",
+    "english": "Sleep",
+    "bengali": "ঘুম",
+    "phonetic": "sliːp",
+    "part_of_speech": "verb",
+    "example_english": "The baby is sleeping peacefully.",
+    "example_bengali": "শিশুটি শান্তিতে ঘুমাচ্ছে।",
+    "synonyms": ["Rest", "Slumber"]
+  },
+  {
+    "id": "21",
+    "english": "Walk",
+    "bengali": "হাঁটা",
+    "phonetic": "wɔːk",
+    "part_of_speech": "verb",
+    "example_english": "They walk in the park every morning.",
+    "example_bengali": "তারা প্রতিদিন সকালে পার্কে হাঁটে।",
+    "synonyms": ["Stroll", "Stride"]
+  },
+  {
+    "id": "22",
+    "english": "Read",
+    "bengali": "পড়া",
+    "phonetic": "riːd",
+    "part_of_speech": "verb",
+    "example_english": "I like to read Bengali literature.",
+    "example_bengali": "আমি বাংলা সাহিত্য পড়তে পছন্দ করি।",
+    "synonyms": ["Study", "Peruse"]
+  },
+  {
+    "id": "23",
+    "english": "Write",
+    "bengali": "লেখা",
+    "phonetic": "raɪt",
+    "part_of_speech": "verb",
+    "example_english": "She writes poems in Bengali.",
+    "example_bengali": "সে বাংলায় কবিতা লেখে।",
+    "synonyms": ["Compose", "Pen"]
+  },
+  {
+    "id": "24",
+    "english": "Thank you",
+    "bengali": "ধন্যবাদ",
+    "phonetic": "θæŋk juː",
+    "part_of_speech": "phrase",
+    "example_english": "Thank you for your help.",
+    "example_bengali": "আপনার সাহায্যের জন্য ধন্যবাদ।",
+    "synonyms": ["Thanks", "Gratitude"]
+  },
+  {
+    "id": "25",
+    "english": "Goodbye",
+    "bengali": "বিদায়",
+    "phonetic": "ˌɡʊdˈbaɪ",
+    "part_of_speech": "interjection",
+    "example_english": "Goodbye, see you tomorrow!",
+    "example_bengali": "বিদায়, কাল দেখা হবে!",
+    "synonyms": ["Farewell", "Bye"]
+  }
+]
